@@ -18,8 +18,8 @@ exports.handler = async (event) => {
           quantity: 1,
         },
       ],
-      success_url: "https://yourdomain.com/success",
-      cancel_url: "https://yourdomain.com/cancel",
+      success_url: "https://zwksystems.engineering.com/success",
+      cancel_url: "https://zwksystems.engineering.com/cancel",
     });
 
     return {
